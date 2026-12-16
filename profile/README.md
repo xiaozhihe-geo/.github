@@ -31,6 +31,8 @@
 |---|---|---|
 | [`xiaozhihe-geo/xiaozhihe-cli`](https://github.com/xiaozhihe-geo/xiaozhihe-cli) | 官方命令行工具（`xzh`）使用文档、标准 Agent Skill（`skills/xiaozhihe-cli/`）、脱敏命令契约、OAuth 2.1 安全说明与协同示例 | 外部 AI Agent、开发者、品牌与服务商运营团队 |
 
+也可在 [Gitee 只读镜像](https://gitee.com/xiaozhihe-geo/xiaozhihe-cli) 查阅文档与技能包。安装和升级请使用[官网安装说明](https://www.xiaozhihe.com/cli/install.md)。
+
 ## 产品工作流：五个核心环节
 
 小纸鹤 GEO 以**中立第三方工具**立场提供监测、诊断与内容协同能力——**只提供工具，不直接为品牌提供 GEO 代运营服务**。监测覆盖 **豆包、DeepSeek、千问、元宝** 四家 AI 平台电脑网页版，回答原文与引用链接逐条留存、可核对。
