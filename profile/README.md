@@ -57,7 +57,9 @@
 
 ## 连接外部 AI Agent
 
-如果你希望在外部 AI 编程工具或桌面 Agent 中直接查询监测与诊断结果、拉取或改写品牌知识库图文、执行发布预检和登记公开信源，请前往 [`xiaozhihe-cli`](https://github.com/xiaozhihe-geo/xiaozhihe-cli) 查看安装指引与标准技能包（`SKILL.md`）。
+通过 [`xiaozhihe-cli`](https://github.com/xiaozhihe-geo/xiaozhihe-cli)，外部 AI Agent 可以读取品牌规范、核对知识库稿件、查看监测与诊断结果，也可以预检文章或准备视频发布清单。视频原片由本人在浏览器选择，最后由本人在各站发表。
+
+涉及会员 Token 的任务先预估费用，再由本人确认。试点账号可通过当前 Agent 分步处理部分监测、诊断和优化任务。具体范围与费用见 [Agent 接入指南](https://github.com/xiaozhihe-geo/xiaozhihe-cli/blob/main/docs/agent-integration.md)。
 
 - 采用 **OAuth 2.1（PKCE S256）** 本机浏览器授权，权限实时继承当前账号角色与品牌范围，随时可在控制台一键撤销设备。
 - 安装脚本与预编译二进制包统一由官网 [`https://www.xiaozhihe.com/cli/install.md`](https://www.xiaozhihe.com/cli/install.md) 提供并做 SHA-256 校验。
